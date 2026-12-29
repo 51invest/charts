@@ -78,8 +78,12 @@
   <url><loc>https://charts.51invest.com/en/i/us-unemployment/</loc></url>
   <url><loc>https://charts.51invest.com/i/crude-oil/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/crude-oil/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ecb-eurusd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ecb-eurusd/</loc></url>
   <url><loc>https://charts.51invest.com/i/fed-funds/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/fed-funds/</loc></url>
+  <url><loc>https://charts.51invest.com/i/nyfed-sofr/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/nyfed-sofr/</loc></url>
   <url><loc>https://charts.51invest.com/i/t10y2y/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/t10y2y/</loc></url>
   <url><loc>https://charts.51invest.com/i/us-10y/</loc></url>
@@ -120,6 +124,20 @@
   <url><loc>https://charts.51invest.com/en/i/old-age-dependency/</loc></url>
   <url><loc>https://charts.51invest.com/i/out-of-pocket-health/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/out-of-pocket-health/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-co2-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-co2-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-gdp-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-gdp-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-internet-users/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-internet-users/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-life-expectancy/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-life-expectancy/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-literacy-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-literacy-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-population/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-population/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-urban-share/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-urban-share/</loc></url>
   <url><loc>https://charts.51invest.com/i/physicians-per-1000/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/physicians-per-1000/</loc></url>
   <url><loc>https://charts.51invest.com/i/population-0-14/</loc></url>
@@ -176,6 +194,8 @@
   <url><loc>https://charts.51invest.com/en/i/cereal-yield/</loc></url>
   <url><loc>https://charts.51invest.com/i/co2-emissions-total/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/co2-emissions-total/</loc></url>
+  <url><loc>https://charts.51invest.com/i/co2-mauna-loa-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/co2-mauna-loa-monthly/</loc></url>
   <url><loc>https://charts.51invest.com/i/co2-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/co2-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/i/electricity-consumption-per-capita/</loc></url>
@@ -192,6 +212,8 @@
   <url><loc>https://charts.51invest.com/en/i/freshwater-withdrawals/</loc></url>
   <url><loc>https://charts.51invest.com/i/irrigated-land/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/irrigated-land/</loc></url>
+  <url><loc>https://charts.51invest.com/i/nasa-temperature-anomaly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/nasa-temperature-anomaly/</loc></url>
   <url><loc>https://charts.51invest.com/i/natural-resources-rents/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/natural-resources-rents/</loc></url>
   <url><loc>https://charts.51invest.com/i/protected-areas/</loc></url>
@@ -200,6 +222,46 @@
   <url><loc>https://charts.51invest.com/en/i/renewable-electricity/</loc></url>
   <url><loc>https://charts.51invest.com/i/renewable-energy/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/renewable-energy/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-con-fert-pt-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-con-fert-pt-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-agri-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-agri-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-arbl-ha/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-arbl-ha/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-arbl-ha-pc/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-arbl-ha-pc/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-crel-ha/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-crel-ha/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-crop-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-crop-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-el5m-ru-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-el5m-ru-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-el5m-ru-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-el5m-ru-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-el5m-ur-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-el5m-ur-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-el5m-ur-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-el5m-ur-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-el5m-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-el5m-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-frst-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-frst-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-prcp-mm/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-prcp-mm/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-totl-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-totl-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-totl-ru-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-totl-ru-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-lnd-totl-ur-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-lnd-totl-ur-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-prd-crel-mt/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-prd-crel-mt/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-prd-crop-xd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-prd-crop-xd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-prd-lvsk-xd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-prd-lvsk-xd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-ag-srf-totl-k2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-ag-srf-totl-k2/</loc></url>
   <url><loc>https://charts.51invest.com/i/clean-water/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/clean-water/</loc></url>
   <url><loc>https://charts.51invest.com/i/electricity-access/</loc></url>
@@ -214,8 +276,32 @@
   <url><loc>https://charts.51invest.com/en/i/internet-users/</loc></url>
   <url><loc>https://charts.51invest.com/i/mobile-subscriptions/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/mobile-subscriptions/</loc></url>
+  <url><loc>https://charts.51invest.com/i/price-bananas/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/price-bananas/</loc></url>
+  <url><loc>https://charts.51invest.com/i/price-bread/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/price-bread/</loc></url>
+  <url><loc>https://charts.51invest.com/i/price-coffee/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/price-coffee/</loc></url>
+  <url><loc>https://charts.51invest.com/i/price-eggs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/price-eggs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/price-gasoline/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/price-gasoline/</loc></url>
+  <url><loc>https://charts.51invest.com/i/price-milk/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/price-milk/</loc></url>
   <url><loc>https://charts.51invest.com/i/undernourishment/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/undernourishment/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wage-ahe/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wage-ahe/</loc></url>
+  <url><loc>https://charts.51invest.com/i/work-minutes-bread/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/work-minutes-bread/</loc></url>
+  <url><loc>https://charts.51invest.com/i/work-minutes-coffee/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/work-minutes-coffee/</loc></url>
+  <url><loc>https://charts.51invest.com/i/work-minutes-eggs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/work-minutes-eggs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/work-minutes-gasoline/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/work-minutes-gasoline/</loc></url>
+  <url><loc>https://charts.51invest.com/i/work-minutes-milk/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/work-minutes-milk/</loc></url>
   <url><loc>https://charts.51invest.com/i/agriculture-value-added/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/agriculture-value-added/</loc></url>
   <url><loc>https://charts.51invest.com/i/air-transport/</loc></url>
@@ -276,6 +362,284 @@
   <url><loc>https://charts.51invest.com/en/i/tourism-arrivals/</loc></url>
   <url><loc>https://charts.51invest.com/i/trade-openness/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/trade-openness/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bg-gsr-nfsv-gd-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bg-gsr-nfsv-gd-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-cmcp-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-cmcp-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-fcty-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-fcty-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-gnfs-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-gnfs-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-insf-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-insf-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-mrch-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-mrch-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-nfsv-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-nfsv-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-royl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-royl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-totl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-totl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-tran-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-tran-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-gsr-trvl-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-gsr-trvl-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-klt-dinv-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-klt-dinv-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-klt-dinv-wd-gd-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-klt-dinv-wd-gd-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-trf-prvt-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-trf-prvt-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bm-trf-pwkr-cd-dt/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bm-trf-pwkr-cd-dt/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-cab-xoka-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-cab-xoka-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-fin-totl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-fin-totl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-gsr-fcty-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-gsr-fcty-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-gsr-gnfs-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-gsr-gnfs-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-gsr-mrch-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-gsr-mrch-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-kac-eoms-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-kac-eoms-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-klt-dinv-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-klt-dinv-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-klt-ptxl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-klt-ptxl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-res-incl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-res-incl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-trf-curr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-trf-curr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bn-trf-kogt-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bn-trf-kogt-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-grt-exta-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-grt-exta-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-grt-tech-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-grt-tech-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-gsr-ccis-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-gsr-ccis-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-gsr-fcty-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-gsr-fcty-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-gsr-gnfs-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-gsr-gnfs-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-gsr-mrch-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-gsr-mrch-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-gsr-nfsv-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-gsr-nfsv-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-gsr-royl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-gsr-royl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-gsr-totl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-gsr-totl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-gsr-tran-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-gsr-tran-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-gsr-trvl-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-gsr-trvl-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-klt-dinv-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-klt-dinv-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-pef-totl-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-pef-totl-cd-wd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-trf-curr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-trf-curr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-trf-pwkr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-trf-pwkr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-bx-trf-pwkr-cd-dt/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-bx-trf-pwkr-cd-dt/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-cm-mkt-indx-zg/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-cm-mkt-indx-zg/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-cm-mkt-lcap-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-cm-mkt-lcap-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-cm-mkt-ldom-no/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-cm-mkt-ldom-no/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-cm-mkt-trad-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-cm-mkt-trad-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-cm-mkt-trad-gd-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-cm-mkt-trad-gd-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-ausl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-ausl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-autl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-autl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-bell-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-bell-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-canl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-canl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-cecl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-cecl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-chel-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-chel-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-czel-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-czel-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-deul-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-deul-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-dnkl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-dnkl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-espl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-espl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-finl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-finl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-fral-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-fral-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-gbrl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-gbrl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-grcl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-grcl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-irll-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-irll-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-isll-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-isll-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-ital-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-ital-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-jpnl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-jpnl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-korl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-korl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-luxl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-luxl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-nldl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-nldl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-norl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-norl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-nzll-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-nzll-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-poll-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-poll-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-prtl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-prtl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-svkl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-svkl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-svnl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-svnl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-swel-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-swel-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-totl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-totl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dc-dac-usal-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dc-dac-usal-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dect-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dect-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dect-gn-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dect-gn-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dimf-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dimf-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dlxf-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dlxf-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dpng-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dpng-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dppg-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dppg-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dstc-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dstc-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dstc-ir-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dstc-ir-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dstc-xp-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dstc-xp-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-dstc-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-dstc-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-mibr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-mibr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-mida-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-mida-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-mwbg-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-mwbg-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-pvlx-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-pvlx-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-pvlx-ex-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-pvlx-ex-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-dod-pvlx-gn-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-dod-pvlx-gn-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-blat-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-blat-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-bond-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-bond-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-dpng-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-dpng-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-faog-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-faog-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-iaea-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-iaea-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-ifad-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-ifad-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-ilog-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-ilog-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-imfn-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-imfn-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-mibr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-mibr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-mida-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-mida-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-mlat-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-mlat-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-moth-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-moth-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-nifc-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-nifc-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-offt-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-offt-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-pbnd-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-pbnd-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-pcbk-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-pcbk-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-pcbo-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-pcbo-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-pngb-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-pngb-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-pngc-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-pngc-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-prop-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-prop-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-prvt-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-prvt-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-rdbn-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-rdbn-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-unai-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-unai-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-uncf-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-uncf-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-uncr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-uncr-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-undp-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-undp-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-unfp-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-unfp-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-unta-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-unta-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-wfpg-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-wfpg-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-nfl-whol-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-nfl-whol-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-alld-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-alld-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-alld-kd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-alld-kd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-oatl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-oatl-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-oatl-kd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-oatl-kd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-odat-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-odat-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-odat-gi-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-odat-gi-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-odat-gn-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-odat-gn-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-odat-kd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-odat-kd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-odat-mp-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-odat-mp-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-oda-odat-pc-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-oda-odat-pc-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-tds-dect-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-tds-dect-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-tds-dect-ex-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-tds-dect-ex-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-tds-dect-gn-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-tds-dect-gn-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-tds-dimf-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-tds-dimf-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-tds-dppf-xp-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-tds-dppf-xp-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wdi-dt-tds-dppg-cd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wdi-dt-tds-dppg-cd/</loc></url>
   <url><loc>https://charts.51invest.com/library/chart-001/</loc></url>
   <url><loc>https://charts.51invest.com/en/library/chart-001/</loc></url>
   <url><loc>https://charts.51invest.com/library/chart-002/</loc></url>
