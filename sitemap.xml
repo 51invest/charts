@@ -408,6 +408,8 @@
   <url><loc>https://charts.51invest.com/en/i/old-age-dependency/</loc></url>
   <url><loc>https://charts.51invest.com/i/openalex-ai-papers/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/openalex-ai-papers/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oppins-employment-us/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oppins-employment-us/</loc></url>
   <url><loc>https://charts.51invest.com/i/out-of-pocket-health/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/out-of-pocket-health/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-child-mortality/</loc></url>
@@ -1430,6 +1432,10 @@
   <url><loc>https://charts.51invest.com/en/i/nasa-temperature-anomaly/</loc></url>
   <url><loc>https://charts.51invest.com/i/natural-resources-rents/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/natural-resources-rents/</loc></url>
+  <url><loc>https://charts.51invest.com/i/openmeteo-city-hot-days/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/openmeteo-city-hot-days/</loc></url>
+  <url><loc>https://charts.51invest.com/i/openmeteo-city-precipitation/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/openmeteo-city-precipitation/</loc></url>
   <url><loc>https://charts.51invest.com/i/openmeteo-city-temperature/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/openmeteo-city-temperature/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-agricultural-land/</loc></url>
@@ -1644,6 +1650,8 @@
   <url><loc>https://charts.51invest.com/en/i/internet-users/</loc></url>
   <url><loc>https://charts.51invest.com/i/mobile-subscriptions/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/mobile-subscriptions/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oppins-consumer-spending-us/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oppins-consumer-spending-us/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-international-tourist-arrivals/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-international-tourist-arrivals/</loc></url>
   <url><loc>https://charts.51invest.com/i/price-bananas/</loc></url>
@@ -1658,6 +1666,8 @@
   <url><loc>https://charts.51invest.com/en/i/price-gasoline/</loc></url>
   <url><loc>https://charts.51invest.com/i/price-milk/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/price-milk/</loc></url>
+  <url><loc>https://charts.51invest.com/i/tsa-checkpoint-travelers/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/tsa-checkpoint-travelers/</loc></url>
   <url><loc>https://charts.51invest.com/i/undernourishment/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/undernourishment/</loc></url>
   <url><loc>https://charts.51invest.com/i/wage-ahe/</loc></url>
@@ -1858,6 +1868,10 @@
   <url><loc>https://charts.51invest.com/en/i/imf-ppppc/</loc></url>
   <url><loc>https://charts.51invest.com/i/imports-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/imports-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/indeed-wage-growth-country/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/indeed-wage-growth-country/</loc></url>
+  <url><loc>https://charts.51invest.com/i/indeed-wage-growth-sector/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/indeed-wage-growth-sector/</loc></url>
   <url><loc>https://charts.51invest.com/i/industry-value-added/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/industry-value-added/</loc></url>
   <url><loc>https://charts.51invest.com/i/inflation-cpi/</loc></url>
@@ -1880,6 +1894,8 @@
   <url><loc>https://charts.51invest.com/en/i/oecd-cli/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-unemployment/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-unemployment/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oppins-job-postings-us/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oppins-job-postings-us/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-gdp-per-capita-maddison-project-database/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-gdp-per-capita-maddison-project-database/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-gdp-per-capita-worldbank/</loc></url>
@@ -1912,6 +1928,8 @@
   <url><loc>https://charts.51invest.com/en/i/uncomtrade-china-exports/</loc></url>
   <url><loc>https://charts.51invest.com/i/uncomtrade-china-imports/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/uncomtrade-china-imports/</loc></url>
+  <url><loc>https://charts.51invest.com/i/us-federal-debt-outstanding/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/us-federal-debt-outstanding/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-ccd-ag-lnd-agri-zs/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-ccd-ag-lnd-agri-zs/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-ccd-ag-lnd-arbl-zs/</loc></url>
