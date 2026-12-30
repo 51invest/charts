@@ -1470,6 +1470,10 @@
   <url><loc>https://charts.51invest.com/en/i/owid-fertilizer-use/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-per-capita-energy-use/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-per-capita-energy-use/</loc></url>
+  <url><loc>https://charts.51invest.com/i/prism-monthly-precip/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/prism-monthly-precip/</loc></url>
+  <url><loc>https://charts.51invest.com/i/prism-monthly-tmean/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/prism-monthly-tmean/</loc></url>
   <url><loc>https://charts.51invest.com/i/protected-areas/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/protected-areas/</loc></url>
   <url><loc>https://charts.51invest.com/i/renewable-electricity/</loc></url>
@@ -1780,6 +1784,10 @@
   <url><loc>https://charts.51invest.com/en/i/bea-pce/</loc></url>
   <url><loc>https://charts.51invest.com/i/bea-personal-income/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/bea-personal-income/</loc></url>
+  <url><loc>https://charts.51invest.com/i/census-bfs-business-applications-sa/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/census-bfs-business-applications-sa/</loc></url>
+  <url><loc>https://charts.51invest.com/i/census-bfs-business-applications-weekly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/census-bfs-business-applications-weekly/</loc></url>
   <url><loc>https://charts.51invest.com/i/census-housing-starts/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/census-housing-starts/</loc></url>
   <url><loc>https://charts.51invest.com/i/census-manufacturers-orders/</loc></url>
@@ -1796,6 +1804,12 @@
   <url><loc>https://charts.51invest.com/en/i/domestic-credit-private/</loc></url>
   <url><loc>https://charts.51invest.com/i/exports-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/exports-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-maize-production/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-maize-production/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-rice-production/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-rice-production/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-wheat-production/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-wheat-production/</loc></url>
   <url><loc>https://charts.51invest.com/i/fdi-inflows-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/fdi-inflows-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/female-labor-participation/</loc></url>
@@ -1952,6 +1966,10 @@
   <url><loc>https://charts.51invest.com/en/i/tourism-arrivals/</loc></url>
   <url><loc>https://charts.51invest.com/i/trade-openness/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/trade-openness/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ukhpi-average-price/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ukhpi-average-price/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ukhpi-house-price-index/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ukhpi-house-price-index/</loc></url>
   <url><loc>https://charts.51invest.com/i/uncomtrade-china-exports/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/uncomtrade-china-exports/</loc></url>
   <url><loc>https://charts.51invest.com/i/uncomtrade-china-imports/</loc></url>
