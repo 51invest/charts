@@ -1784,6 +1784,20 @@
   <url><loc>https://charts.51invest.com/en/i/bea-pce/</loc></url>
   <url><loc>https://charts.51invest.com/i/bea-personal-income/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/bea-personal-income/</loc></url>
+  <url><loc>https://charts.51invest.com/i/boj-cgpi/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/boj-cgpi/</loc></url>
+  <url><loc>https://charts.51invest.com/i/boj-current-account/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/boj-current-account/</loc></url>
+  <url><loc>https://charts.51invest.com/i/boj-sppi/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/boj-sppi/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bundesbank-cpi-yoy/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bundesbank-cpi-yoy/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bundesbank-policy-rates/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bundesbank-policy-rates/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bundesbank-real-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bundesbank-real-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bundesbank-unemployment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bundesbank-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/census-bfs-business-applications-sa/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/census-bfs-business-applications-sa/</loc></url>
   <url><loc>https://charts.51invest.com/i/census-bfs-business-applications-weekly/</loc></url>
@@ -1950,8 +1964,20 @@
   <url><loc>https://charts.51invest.com/en/i/nber-recession/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-cli/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-cli/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-cpi-yoy/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-cpi-yoy/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-gdp-growth-qoq/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-gdp-growth-qoq/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-leading-indicator/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-leading-indicator/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-long-term-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-long-term-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-short-term-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-short-term-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-unemployment/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-unemployment/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-unemployment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/oppins-job-postings-us/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oppins-job-postings-us/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-gdp-per-capita-maddison-project-database/</loc></url>
@@ -1970,6 +1996,12 @@
   <url><loc>https://charts.51invest.com/en/i/portwatch-chokepoint-trade-volume/</loc></url>
   <url><loc>https://charts.51invest.com/i/portwatch-chokepoint-vessels/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/portwatch-chokepoint-vessels/</loc></url>
+  <url><loc>https://charts.51invest.com/i/rba-cash-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/rba-cash-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/rba-cpi/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/rba-cpi/</loc></url>
+  <url><loc>https://charts.51invest.com/i/rba-unemployment/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/rba-unemployment/</loc></url>
   <url><loc>https://charts.51invest.com/i/remittances-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/remittances-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/services-value-added/</loc></url>
@@ -1978,6 +2010,14 @@
   <url><loc>https://charts.51invest.com/en/i/spdj-case-shiller/</loc></url>
   <url><loc>https://charts.51invest.com/i/spdj-sp500-return/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/spdj-sp500-return/</loc></url>
+  <url><loc>https://charts.51invest.com/i/statcan-federal-fiscal/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/statcan-federal-fiscal/</loc></url>
+  <url><loc>https://charts.51invest.com/i/statcan-gov-debt/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/statcan-gov-debt/</loc></url>
+  <url><loc>https://charts.51invest.com/i/statcan-real-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/statcan-real-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/statcan-services-trade/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/statcan-services-trade/</loc></url>
   <url><loc>https://charts.51invest.com/i/stocks-turnover/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/stocks-turnover/</loc></url>
   <url><loc>https://charts.51invest.com/i/tax-revenue-gdp/</loc></url>
