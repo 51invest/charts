@@ -396,6 +396,8 @@
   <url><loc>https://charts.51invest.com/en/i/github-ai-repos/</loc></url>
   <url><loc>https://charts.51invest.com/i/hospital-beds/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/hospital-beds/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-informal-employment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-informal-employment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/immunization-dpt/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/immunization-dpt/</loc></url>
   <url><loc>https://charts.51invest.com/i/infant-mortality/</loc></url>
@@ -452,6 +454,8 @@
   <url><loc>https://charts.51invest.com/en/i/poverty-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/primary-completion/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/primary-completion/</loc></url>
+  <url><loc>https://charts.51invest.com/i/pwt-annual-hours-worked/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/pwt-annual-hours-worked/</loc></url>
   <url><loc>https://charts.51invest.com/i/rd-expenditure-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/rd-expenditure-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/researchers-per-million/</loc></url>
@@ -468,6 +472,10 @@
   <url><loc>https://charts.51invest.com/en/i/total-dependency/</loc></url>
   <url><loc>https://charts.51invest.com/i/unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/unemployment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unwpp-median-age/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unwpp-median-age/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unwpp-population-total/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unwpp-population-total/</loc></url>
   <url><loc>https://charts.51invest.com/i/urban-population/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/urban-population/</loc></url>
   <url><loc>https://charts.51invest.com/i/urban-population-growth/</loc></url>
@@ -1626,6 +1634,8 @@
   <url><loc>https://charts.51invest.com/en/i/wdi-er-lnd-ptld-zs/</loc></url>
   <url><loc>https://charts.51invest.com/i/wdi-er-mrn-ptmr-zs/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wdi-er-mrn-ptmr-zs/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ameco-household-saving-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ameco-household-saving-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/clean-water/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/clean-water/</loc></url>
   <url><loc>https://charts.51invest.com/i/electricity-access/</loc></url>
@@ -1840,6 +1850,8 @@
   <url><loc>https://charts.51invest.com/en/i/gross-savings-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/high-tech-exports/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/high-tech-exports/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-unemployment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/imf-bca-ngdpd/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/imf-bca-ngdpd/</loc></url>
   <url><loc>https://charts.51invest.com/i/imf-gdp-growth/</loc></url>
