@@ -1816,6 +1816,12 @@
   <url><loc>https://charts.51invest.com/en/i/current-account-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/domestic-credit-private/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/domestic-credit-private/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ember-electricity-generation/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ember-electricity-generation/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ember-electricity-mix/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ember-electricity-mix/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ember-emissions-intensity/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ember-emissions-intensity/</loc></url>
   <url><loc>https://charts.51invest.com/i/exports-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/exports-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/faostat-maize-production/</loc></url>
@@ -2034,6 +2040,12 @@
   <url><loc>https://charts.51invest.com/en/i/uncomtrade-china-exports/</loc></url>
   <url><loc>https://charts.51invest.com/i/uncomtrade-china-imports/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/uncomtrade-china-imports/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unctad-commodity-price-indices/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unctad-commodity-price-indices/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unctad-container-throughput/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unctad-container-throughput/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unctad-liner-shipping-index/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unctad-liner-shipping-index/</loc></url>
   <url><loc>https://charts.51invest.com/i/us-federal-debt-outstanding/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/us-federal-debt-outstanding/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-ccd-ag-lnd-agri-zs/</loc></url>
