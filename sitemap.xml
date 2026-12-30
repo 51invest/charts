@@ -292,6 +292,8 @@
   <url><loc>https://charts.51invest.com/en/i/fredy-tedrate/</loc></url>
   <url><loc>https://charts.51invest.com/i/fredy-totresns/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/fredy-totresns/</loc></url>
+  <url><loc>https://charts.51invest.com/i/maddison-gdp-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/maddison-gdp-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/i/nyfed-sofr/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/nyfed-sofr/</loc></url>
   <url><loc>https://charts.51invest.com/i/stlouisfed-financial-stress/</loc></url>
@@ -420,6 +422,8 @@
   <url><loc>https://charts.51invest.com/en/i/owid-co2-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-gdp-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-gdp-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-happiness/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-happiness/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-human-development-index/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-human-development-index/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-infant-mortality/</loc></url>
@@ -438,6 +442,8 @@
   <url><loc>https://charts.51invest.com/en/i/owid-population/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-urban-share/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-urban-share/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-women-in-parliament/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-women-in-parliament/</loc></url>
   <url><loc>https://charts.51invest.com/i/physicians-per-1000/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/physicians-per-1000/</loc></url>
   <url><loc>https://charts.51invest.com/i/population-0-14/</loc></url>
@@ -1664,6 +1670,8 @@
   <url><loc>https://charts.51invest.com/en/i/oppins-consumer-spending-us/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-international-tourist-arrivals/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-international-tourist-arrivals/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-overweight-adults/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-overweight-adults/</loc></url>
   <url><loc>https://charts.51invest.com/i/price-bananas/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/price-bananas/</loc></url>
   <url><loc>https://charts.51invest.com/i/price-bread/</loc></url>
