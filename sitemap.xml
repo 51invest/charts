@@ -1520,6 +1520,8 @@
   <url><loc>https://charts.51invest.com/en/i/nasa-temperature-anomaly/</loc></url>
   <url><loc>https://charts.51invest.com/i/natural-resources-rents/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/natural-resources-rents/</loc></url>
+  <url><loc>https://charts.51invest.com/i/noaa-ncei-global-temp-anomaly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/noaa-ncei-global-temp-anomaly/</loc></url>
   <url><loc>https://charts.51invest.com/i/openmeteo-city-hot-days/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/openmeteo-city-hot-days/</loc></url>
   <url><loc>https://charts.51invest.com/i/openmeteo-city-precipitation/</loc></url>
@@ -1536,10 +1538,16 @@
   <url><loc>https://charts.51invest.com/en/i/owid-cereal-yield/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-co2-emissions-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-co2-emissions-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-consumption-co2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-consumption-co2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-consumption-co2-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-consumption-co2-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-fertilizer-use/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-fertilizer-use/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-per-capita-energy-use/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-per-capita-energy-use/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-territorial-co2-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-territorial-co2-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/i/prism-monthly-precip/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/prism-monthly-precip/</loc></url>
   <url><loc>https://charts.51invest.com/i/prism-monthly-tmean/</loc></url>
@@ -2158,6 +2166,12 @@
   <url><loc>https://charts.51invest.com/en/i/wb-cpi-iq-cpa-fisp-xq/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-cpi-iq-cpa-gndr-xq/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-cpi-iq-cpa-gndr-xq/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-edb-entrants/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-edb-entrants/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-edb-exiters/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-edb-exiters/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-edb-exporters/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-edb-exporters/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-ef2-ef-efm-prod-xd/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-ef2-ef-efm-prod-xd/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-ef2-ef-efm-univ-xd/</loc></url>
@@ -2230,6 +2244,14 @@
   <url><loc>https://charts.51invest.com/en/i/wb-ids-bx-gsr-totl-cd/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-ids-bx-trf-pwkr-cd-dt/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-ids-bx-trf-pwkr-cd-dt/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-jedh-debt-securities-nonres/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-jedh-debt-securities-nonres/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-jedh-intl-debt-securities/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-jedh-intl-debt-securities/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-jedh-portfolio-assets/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-jedh-portfolio-assets/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-jedh-reserves-ex-gold/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-jedh-reserves-ex-gold/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-job-bm-klt-dinv-wd-gd-zs/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-job-bm-klt-dinv-wd-gd-zs/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-job-bm-trf-pwkr-cd-dt/</loc></url>
@@ -2246,6 +2268,18 @@
   <url><loc>https://charts.51invest.com/en/i/wb-job-eg-use-elec-kh-pc/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-job-en-pop-dnst/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-job-en-pop-dnst/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-qeds-external-debt-fx-usd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-qeds-external-debt-fx-usd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-qeds-external-debt-usd/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-qeds-external-debt-usd/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-qpsd-gg-debt-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-qpsd-gg-debt-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-qpsd-gg-domestic-currency-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-qpsd-gg-domestic-currency-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-qpsd-gg-external-creditors-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-qpsd-gg-external-creditors-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-rpw-recv-cost/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-rpw-recv-cost/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-snp-si-pov-nahc/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-snp-si-pov-nahc/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-snt-sp-pop-totl/</loc></url>
