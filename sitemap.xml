@@ -188,6 +188,8 @@
   <url><loc>https://charts.51invest.com/en/i/hy-spread/</loc></url>
   <url><loc>https://charts.51invest.com/i/nasdaq-composite/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/nasdaq-composite/</loc></url>
+  <url><loc>https://charts.51invest.com/i/snb-key-interest-rates/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/snb-key-interest-rates/</loc></url>
   <url><loc>https://charts.51invest.com/i/sse-composite/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/sse-composite/</loc></url>
   <url><loc>https://charts.51invest.com/i/term-spread-10y3m/</loc></url>
@@ -1830,6 +1832,8 @@
   <url><loc>https://charts.51invest.com/en/i/bundesbank-real-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/bundesbank-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/bundesbank-unemployment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/cbs-consumer-confidence/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/cbs-consumer-confidence/</loc></url>
   <url><loc>https://charts.51invest.com/i/census-bfs-business-applications-sa/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/census-bfs-business-applications-sa/</loc></url>
   <url><loc>https://charts.51invest.com/i/census-bfs-business-applications-weekly/</loc></url>
@@ -1858,6 +1862,8 @@
   <url><loc>https://charts.51invest.com/en/i/ember-power-capacity/</loc></url>
   <url><loc>https://charts.51invest.com/i/ember-power-emissions/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/ember-power-emissions/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-unemployment-rate-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-unemployment-rate-monthly/</loc></url>
   <url><loc>https://charts.51invest.com/i/exports-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/exports-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/faostat-maize-production/</loc></url>
