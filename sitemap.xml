@@ -208,6 +208,8 @@
   <url><loc>https://charts.51invest.com/en/i/bis-cpi-usa/</loc></url>
   <url><loc>https://charts.51invest.com/i/copper-oil/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/copper-oil/</loc></url>
+  <url><loc>https://charts.51invest.com/i/fao-food-price-index/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/fao-food-price-index/</loc></url>
   <url><loc>https://charts.51invest.com/i/fredx-cpiaucsl/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/fredx-cpiaucsl/</loc></url>
   <url><loc>https://charts.51invest.com/i/fredx-cpilfesl/</loc></url>
@@ -412,6 +414,12 @@
   <url><loc>https://charts.51invest.com/en/i/old-age-dependency/</loc></url>
   <url><loc>https://charts.51invest.com/i/openalex-ai-papers/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/openalex-ai-papers/</loc></url>
+  <url><loc>https://charts.51invest.com/i/openalex-climate-papers/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/openalex-climate-papers/</loc></url>
+  <url><loc>https://charts.51invest.com/i/openalex-economics-papers/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/openalex-economics-papers/</loc></url>
+  <url><loc>https://charts.51invest.com/i/openalex-inequality-papers/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/openalex-inequality-papers/</loc></url>
   <url><loc>https://charts.51invest.com/i/oppins-employment-us/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oppins-employment-us/</loc></url>
   <url><loc>https://charts.51invest.com/i/out-of-pocket-health/</loc></url>
@@ -476,10 +484,34 @@
   <url><loc>https://charts.51invest.com/en/i/tertiary-enrollment/</loc></url>
   <url><loc>https://charts.51invest.com/i/total-dependency/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/total-dependency/</loc></url>
+  <url><loc>https://charts.51invest.com/i/undp-expected-schooling/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/undp-expected-schooling/</loc></url>
+  <url><loc>https://charts.51invest.com/i/undp-gni-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/undp-gni-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/i/undp-hdi/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/undp-hdi/</loc></url>
+  <url><loc>https://charts.51invest.com/i/undp-life-expectancy/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/undp-life-expectancy/</loc></url>
+  <url><loc>https://charts.51invest.com/i/undp-mean-schooling/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/undp-mean-schooling/</loc></url>
   <url><loc>https://charts.51invest.com/i/unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/unemployment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unhcr-forced-displacement-world/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unhcr-forced-displacement-world/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unhcr-refugees-hosted/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unhcr-refugees-hosted/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unhcr-refugees-origin/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unhcr-refugees-origin/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unwpp-fertility-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unwpp-fertility-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unwpp-infant-mortality/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unwpp-infant-mortality/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unwpp-life-expectancy/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unwpp-life-expectancy/</loc></url>
   <url><loc>https://charts.51invest.com/i/unwpp-median-age/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/unwpp-median-age/</loc></url>
+  <url><loc>https://charts.51invest.com/i/unwpp-net-migration/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/unwpp-net-migration/</loc></url>
   <url><loc>https://charts.51invest.com/i/unwpp-population-total/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/unwpp-population-total/</loc></url>
   <url><loc>https://charts.51invest.com/i/urban-population/</loc></url>
@@ -1822,6 +1854,10 @@
   <url><loc>https://charts.51invest.com/en/i/ember-electricity-mix/</loc></url>
   <url><loc>https://charts.51invest.com/i/ember-emissions-intensity/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/ember-emissions-intensity/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ember-power-capacity/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ember-power-capacity/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ember-power-emissions/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ember-power-emissions/</loc></url>
   <url><loc>https://charts.51invest.com/i/exports-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/exports-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/faostat-maize-production/</loc></url>
