@@ -114,10 +114,30 @@
   <url><loc>https://charts.51invest.com/en/themes/prices-and-work/</loc></url>
   <url><loc>https://charts.51invest.com/themes/global-rates-and-money/</loc></url>
   <url><loc>https://charts.51invest.com/en/themes/global-rates-and-money/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bis-credit-to-gdp-gap/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bis-credit-to-gdp-gap/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bis-credit-to-gdp-ratio/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bis-credit-to-gdp-ratio/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bis-house-price-index/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bis-house-price-index/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bis-household-debt-service-ratio/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bis-household-debt-service-ratio/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bis-private-debt-service-ratio/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bis-private-debt-service-ratio/</loc></url>
   <url><loc>https://charts.51invest.com/i/fdic-bank-failures/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/fdic-bank-failures/</loc></url>
   <url><loc>https://charts.51invest.com/i/fear-greed/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/fear-greed/</loc></url>
+  <url><loc>https://charts.51invest.com/i/fed-ci-loans-real/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/fed-ci-loans-real/</loc></url>
+  <url><loc>https://charts.51invest.com/i/fed-household-debt-service/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/fed-household-debt-service/</loc></url>
+  <url><loc>https://charts.51invest.com/i/fhfa-hpi-monthly-nsa/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/fhfa-hpi-monthly-nsa/</loc></url>
+  <url><loc>https://charts.51invest.com/i/fhfa-hpi-monthly-sa/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/fhfa-hpi-monthly-sa/</loc></url>
+  <url><loc>https://charts.51invest.com/i/fhfa-hpi-state-quarterly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/fhfa-hpi-state-quarterly/</loc></url>
   <url><loc>https://charts.51invest.com/i/fredx-anfci/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/fredx-anfci/</loc></url>
   <url><loc>https://charts.51invest.com/i/fredx-bamlc0a0cm/</loc></url>
@@ -190,14 +210,28 @@
   <url><loc>https://charts.51invest.com/en/i/hy-spread/</loc></url>
   <url><loc>https://charts.51invest.com/i/nasdaq-composite/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/nasdaq-composite/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-npl-ratio/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-npl-ratio/</loc></url>
   <url><loc>https://charts.51invest.com/i/snb-key-interest-rates/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/snb-key-interest-rates/</loc></url>
   <url><loc>https://charts.51invest.com/i/sse-composite/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/sse-composite/</loc></url>
+  <url><loc>https://charts.51invest.com/i/stlfsi4/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/stlfsi4/</loc></url>
   <url><loc>https://charts.51invest.com/i/term-spread-10y3m/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/term-spread-10y3m/</loc></url>
+  <url><loc>https://charts.51invest.com/i/treasury-auction-bid-to-cover/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/treasury-auction-bid-to-cover/</loc></url>
+  <url><loc>https://charts.51invest.com/i/treasury-auction-high-yield/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/treasury-auction-high-yield/</loc></url>
+  <url><loc>https://charts.51invest.com/i/treasury-average-interest-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/treasury-average-interest-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/us-10y-tips-real-yield/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/us-10y-tips-real-yield/</loc></url>
   <url><loc>https://charts.51invest.com/i/us-30y/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/us-30y/</loc></url>
+  <url><loc>https://charts.51invest.com/i/us-5y5y-forward-inflation/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/us-5y5y-forward-inflation/</loc></url>
   <url><loc>https://charts.51invest.com/i/vix/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/vix/</loc></url>
   <url><loc>https://charts.51invest.com/i/bis-china-cpi/</loc></url>
@@ -414,8 +448,24 @@
   <url><loc>https://charts.51invest.com/en/i/github-ai-repos/</loc></url>
   <url><loc>https://charts.51invest.com/i/hospital-beds/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/hospital-beds/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-employment-population-ratio/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-employment-population-ratio/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-fatal-occupational-injuries/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-fatal-occupational-injuries/</loc></url>
   <url><loc>https://charts.51invest.com/i/ilo-informal-employment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/ilo-informal-employment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-labor-force-participation-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-labor-force-participation-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-labour-rights-compliance/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-labour-rights-compliance/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-nonfatal-occupational-injuries/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-nonfatal-occupational-injuries/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-social-protection-coverage/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-social-protection-coverage/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-youth-neet-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-youth-neet-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ilo-youth-unemployment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ilo-youth-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/immunization-dpt/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/immunization-dpt/</loc></url>
   <url><loc>https://charts.51invest.com/i/infant-mortality/</loc></url>
@@ -442,10 +492,14 @@
   <url><loc>https://charts.51invest.com/en/i/owid-child-mortality/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-co2-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-co2-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-fertility-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-fertility-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-gdp-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-gdp-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-happiness/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-happiness/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-hospital-beds/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-hospital-beds/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-human-development-index/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-human-development-index/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-infant-mortality/</loc></url>
@@ -460,8 +514,16 @@
   <url><loc>https://charts.51invest.com/en/i/owid-maternal-mortality/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-mean-years-of-schooling/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-mean-years-of-schooling/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-nurses-midwives/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-nurses-midwives/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-physicians/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-physicians/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-population/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-population/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-population-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-population-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-suicide-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-suicide-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-urban-share/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-urban-share/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-women-in-parliament/</loc></url>
@@ -492,12 +554,24 @@
   <url><loc>https://charts.51invest.com/en/i/road-traffic-deaths/</loc></url>
   <url><loc>https://charts.51invest.com/i/rural-population/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/rural-population/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-education-completion/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-education-completion/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-electricity-access/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-electricity-access/</loc></url>
   <url><loc>https://charts.51invest.com/i/sdg-food-waste-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/sdg-food-waste-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/i/sdg-homicide-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/sdg-homicide-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-poverty-headcount/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-poverty-headcount/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-under5-mortality/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-under5-mortality/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-urban-safe-drinking-water/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-urban-safe-drinking-water/</loc></url>
   <url><loc>https://charts.51invest.com/i/sdg-women-managers/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/sdg-women-managers/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-youth-neet/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-youth-neet/</loc></url>
   <url><loc>https://charts.51invest.com/i/secondary-enrollment/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/secondary-enrollment/</loc></url>
   <url><loc>https://charts.51invest.com/i/tertiary-enrollment/</loc></url>
@@ -1484,6 +1558,12 @@
   <url><loc>https://charts.51invest.com/en/i/arable-land/</loc></url>
   <url><loc>https://charts.51invest.com/i/cereal-yield/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/cereal-yield/</loc></url>
+  <url><loc>https://charts.51invest.com/i/climate-watch-electricity-heat-co2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/climate-watch-electricity-heat-co2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/climate-watch-energy-co2/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/climate-watch-energy-co2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/climate-watch-industrial-processes-ghg/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/climate-watch-industrial-processes-ghg/</loc></url>
   <url><loc>https://charts.51invest.com/i/co2-emissions-total/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/co2-emissions-total/</loc></url>
   <url><loc>https://charts.51invest.com/i/co2-mauna-loa-monthly/</loc></url>
@@ -1496,6 +1576,22 @@
   <url><loc>https://charts.51invest.com/en/i/energy-imports/</loc></url>
   <url><loc>https://charts.51invest.com/i/energy-use-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/energy-use-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-renewable-energy-share/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-renewable-energy-share/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-cereal-area-harvested/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-cereal-area-harvested/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-cereal-production/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-cereal-production/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-cereal-yield/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-cereal-yield/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-maize-area-harvested/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-maize-area-harvested/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-maize-yield/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-maize-yield/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-rice-area-harvested/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-rice-area-harvested/</loc></url>
+  <url><loc>https://charts.51invest.com/i/faostat-wheat-area-harvested/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/faostat-wheat-area-harvested/</loc></url>
   <url><loc>https://charts.51invest.com/i/fertilizer-use/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/fertilizer-use/</loc></url>
   <url><loc>https://charts.51invest.com/i/forest-area/</loc></url>
@@ -1520,8 +1616,30 @@
   <url><loc>https://charts.51invest.com/en/i/nasa-temperature-anomaly/</loc></url>
   <url><loc>https://charts.51invest.com/i/natural-resources-rents/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/natural-resources-rents/</loc></url>
+  <url><loc>https://charts.51invest.com/i/nd-gain-index/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/nd-gain-index/</loc></url>
+  <url><loc>https://charts.51invest.com/i/nd-gain-readiness/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/nd-gain-readiness/</loc></url>
+  <url><loc>https://charts.51invest.com/i/nd-gain-vulnerability/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/nd-gain-vulnerability/</loc></url>
+  <url><loc>https://charts.51invest.com/i/noaa-ch4-global-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/noaa-ch4-global-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/i/noaa-co2-global-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/noaa-co2-global-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/i/noaa-n2o-global-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/noaa-n2o-global-monthly/</loc></url>
   <url><loc>https://charts.51invest.com/i/noaa-ncei-global-temp-anomaly/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/noaa-ncei-global-temp-anomaly/</loc></url>
+  <url><loc>https://charts.51invest.com/i/noaa-sf6-global-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/noaa-sf6-global-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/i/nsidc-antarctic-area/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/nsidc-antarctic-area/</loc></url>
+  <url><loc>https://charts.51invest.com/i/nsidc-antarctic-extent/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/nsidc-antarctic-extent/</loc></url>
+  <url><loc>https://charts.51invest.com/i/nsidc-arctic-area/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/nsidc-arctic-area/</loc></url>
+  <url><loc>https://charts.51invest.com/i/nsidc-arctic-extent/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/nsidc-arctic-extent/</loc></url>
   <url><loc>https://charts.51invest.com/i/openmeteo-city-hot-days/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/openmeteo-city-hot-days/</loc></url>
   <url><loc>https://charts.51invest.com/i/openmeteo-city-precipitation/</loc></url>
@@ -1542,10 +1660,14 @@
   <url><loc>https://charts.51invest.com/en/i/owid-consumption-co2/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-consumption-co2-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-consumption-co2-per-capita/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-electricity-access/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-electricity-access/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-fertilizer-use/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-fertilizer-use/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-per-capita-energy-use/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-per-capita-energy-use/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-renewable-share-energy/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-renewable-share-energy/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-territorial-co2-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-territorial-co2-per-capita/</loc></url>
   <url><loc>https://charts.51invest.com/i/prism-monthly-precip/</loc></url>
@@ -1558,6 +1680,10 @@
   <url><loc>https://charts.51invest.com/en/i/renewable-electricity/</loc></url>
   <url><loc>https://charts.51invest.com/i/renewable-energy/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/renewable-energy/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-ghg-emissions/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-ghg-emissions/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-pm25-exposure/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-pm25-exposure/</loc></url>
   <url><loc>https://charts.51invest.com/i/sdg-water-stress/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/sdg-water-stress/</loc></url>
   <url><loc>https://charts.51invest.com/i/usgs-earthquakes-m5/</loc></url>
@@ -1862,6 +1988,18 @@
   <url><loc>https://charts.51invest.com/en/i/agriculture-value-added/</loc></url>
   <url><loc>https://charts.51invest.com/i/air-transport/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/air-transport/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ameco-current-account-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ameco-current-account-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ameco-gdp-per-employed/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ameco-gdp-per-employed/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ameco-gov-net-lending-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ameco-gov-net-lending-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ameco-real-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ameco-real-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/ameco-unit-labour-cost-index/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/ameco-unit-labour-cost-index/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bea-disposable-income/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bea-disposable-income/</loc></url>
   <url><loc>https://charts.51invest.com/i/bea-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/bea-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/bea-investment/</loc></url>
@@ -1870,6 +2008,12 @@
   <url><loc>https://charts.51invest.com/en/i/bea-pce/</loc></url>
   <url><loc>https://charts.51invest.com/i/bea-personal-income/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/bea-personal-income/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bea-personal-saving-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bea-personal-saving-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bea-real-disposable-income/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bea-real-disposable-income/</loc></url>
+  <url><loc>https://charts.51invest.com/i/bea-real-pce/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/bea-real-pce/</loc></url>
   <url><loc>https://charts.51invest.com/i/boj-cgpi/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/boj-cgpi/</loc></url>
   <url><loc>https://charts.51invest.com/i/boj-current-account/</loc></url>
@@ -1884,6 +2028,14 @@
   <url><loc>https://charts.51invest.com/en/i/bundesbank-real-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/bundesbank-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/bundesbank-unemployment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/cbo-federal-debt-held-public-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/cbo-federal-debt-held-public-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/cbo-federal-deficit-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/cbo-federal-deficit-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/cbo-federal-outlays-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/cbo-federal-outlays-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/cbo-federal-receipts-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/cbo-federal-receipts-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/cbs-consumer-confidence/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/cbs-consumer-confidence/</loc></url>
   <url><loc>https://charts.51invest.com/i/census-bfs-business-applications-sa/</loc></url>
@@ -1914,6 +2066,24 @@
   <url><loc>https://charts.51invest.com/en/i/ember-power-capacity/</loc></url>
   <url><loc>https://charts.51invest.com/i/ember-power-emissions/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/ember-power-emissions/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-employment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-employment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-gdp-growth-qoq/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-gdp-growth-qoq/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-government-debt-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-government-debt-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-hicp-core/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-hicp-core/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-hicp-inflation/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-hicp-inflation/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-house-price-index/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-house-price-index/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-industrial-production/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-industrial-production/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-rd-intensity/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-rd-intensity/</loc></url>
+  <url><loc>https://charts.51invest.com/i/eurostat-retail-trade-volume/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/eurostat-retail-trade-volume/</loc></url>
   <url><loc>https://charts.51invest.com/i/eurostat-unemployment-rate-monthly/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/eurostat-unemployment-rate-monthly/</loc></url>
   <url><loc>https://charts.51invest.com/i/exports-gdp/</loc></url>
@@ -1926,6 +2096,8 @@
   <url><loc>https://charts.51invest.com/en/i/faostat-wheat-production/</loc></url>
   <url><loc>https://charts.51invest.com/i/fdi-inflows-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/fdi-inflows-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/fed-capacity-utilization/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/fed-capacity-utilization/</loc></url>
   <url><loc>https://charts.51invest.com/i/female-labor-participation/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/female-labor-participation/</loc></url>
   <url><loc>https://charts.51invest.com/i/fred-gdpnow/</loc></url>
@@ -2066,18 +2238,38 @@
   <url><loc>https://charts.51invest.com/en/i/oecd-cli/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-cpi-yoy/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-cpi-yoy/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-current-account-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-current-account-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-employment/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-employment/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-exports-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-exports-growth/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-gdp-growth-qoq/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-gdp-growth-qoq/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-gfcf-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-gfcf-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-gov-consumption-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-gov-consumption-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-hourly-earnings-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-hourly-earnings-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-household-consumption-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-household-consumption-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-imports-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-imports-growth/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-leading-indicator/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-leading-indicator/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-long-term-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-long-term-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-manufacturing-production-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-manufacturing-production-growth/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-short-term-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-short-term-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-unemployment/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-unemployment/</loc></url>
   <url><loc>https://charts.51invest.com/i/oecd-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oecd-unemployment-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/oecd-unit-labour-cost-growth/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/oecd-unit-labour-cost-growth/</loc></url>
   <url><loc>https://charts.51invest.com/i/oppins-job-postings-us/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/oppins-job-postings-us/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-gdp-per-capita-maddison-project-database/</loc></url>
@@ -2086,6 +2278,10 @@
   <url><loc>https://charts.51invest.com/en/i/owid-gdp-per-capita-worldbank/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-labor-force-participation-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-labor-force-participation-rate/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-military-expenditure-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-military-expenditure-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/owid-patent-applications-per-million/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/owid-patent-applications-per-million/</loc></url>
   <url><loc>https://charts.51invest.com/i/owid-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/owid-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/patent-applications/</loc></url>
@@ -2096,6 +2292,14 @@
   <url><loc>https://charts.51invest.com/en/i/portwatch-chokepoint-trade-volume/</loc></url>
   <url><loc>https://charts.51invest.com/i/portwatch-chokepoint-vessels/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/portwatch-chokepoint-vessels/</loc></url>
+  <url><loc>https://charts.51invest.com/i/pwt-capital-stock/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/pwt-capital-stock/</loc></url>
+  <url><loc>https://charts.51invest.com/i/pwt-employment/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/pwt-employment/</loc></url>
+  <url><loc>https://charts.51invest.com/i/pwt-labour-share/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/pwt-labour-share/</loc></url>
+  <url><loc>https://charts.51invest.com/i/pwt-real-gdp-expenditure/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/pwt-real-gdp-expenditure/</loc></url>
   <url><loc>https://charts.51invest.com/i/rba-cash-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/rba-cash-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/rba-cpi/</loc></url>
@@ -2104,6 +2308,8 @@
   <url><loc>https://charts.51invest.com/en/i/rba-unemployment/</loc></url>
   <url><loc>https://charts.51invest.com/i/remittances-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/remittances-gdp/</loc></url>
+  <url><loc>https://charts.51invest.com/i/sdg-labour-income-share/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/sdg-labour-income-share/</loc></url>
   <url><loc>https://charts.51invest.com/i/sdg-tourism-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/sdg-tourism-gdp/</loc></url>
   <url><loc>https://charts.51invest.com/i/services-value-added/</loc></url>
@@ -2128,6 +2334,12 @@
   <url><loc>https://charts.51invest.com/en/i/tourism-arrivals/</loc></url>
   <url><loc>https://charts.51invest.com/i/trade-openness/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/trade-openness/</loc></url>
+  <url><loc>https://charts.51invest.com/i/treasury-federal-deficit-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/treasury-federal-deficit-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/i/treasury-federal-outlays-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/treasury-federal-outlays-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/i/treasury-federal-receipts-monthly/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/treasury-federal-receipts-monthly/</loc></url>
   <url><loc>https://charts.51invest.com/i/ukhpi-average-price/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/ukhpi-average-price/</loc></url>
   <url><loc>https://charts.51invest.com/i/ukhpi-house-price-index/</loc></url>
@@ -2186,8 +2398,20 @@
   <url><loc>https://charts.51invest.com/en/i/wb-fdx-borrow-any-t-d-1/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-fdx-borrow-any-t-d-2/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-fdx-borrow-any-t-d-2/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-gem-cpi-yoy/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-gem-cpi-yoy/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-gem-gdp-constant/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-gem-gdp-constant/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-gem-goods-exports/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-gem-goods-exports/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-gem-goods-imports/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-gem-goods-imports/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-gem-industrial-production/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-gem-industrial-production/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-gem-reer/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-gem-reer/</loc></url>
+  <url><loc>https://charts.51invest.com/i/wb-gem-retail-sales/</loc></url>
+  <url><loc>https://charts.51invest.com/en/i/wb-gem-retail-sales/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-gem-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/en/i/wb-gem-unemployment-rate/</loc></url>
   <url><loc>https://charts.51invest.com/i/wb-gep-nygdpmktpkdz/</loc></url>
